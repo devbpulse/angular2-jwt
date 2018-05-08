@@ -1,10 +1,10 @@
 {
   "name": "@auth0/angular-jwt",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "JSON Web Token helper library for Angular",
   "scripts": {
     "prepublish": "ngc && npm run build",
-    "build": "webpack"
+    "build": "node init && webpack"
   },
   "repository": {
     "type": "git",
